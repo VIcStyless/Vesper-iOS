@@ -1,3 +1,38 @@
+<p align="center"><img src="vesper-logo.svg" width="110" alt="Vesper"></p>
+<h1 align="center">Vesper for iPhone &amp; iPad</h1>
+<p align="center">Play Minecraft: Java Edition on iOS and iPadOS.<br>
+<a href="https://vicstyless.github.io/Vesper/">Website</a> · <a href="https://github.com/VIcStyless/Vesper-iOS/releases/latest">Download</a> · <a href="https://github.com/VIcStyless/Vesper">Vesper for desktop</a> · <a href="https://github.com/VIcStyless/Vesper-Android">Vesper for Android</a></p>
+
+---
+
+**Vesper for iOS** is the iPhone and iPad edition of [Vesper](https://github.com/VIcStyless/Vesper). It is a fork of **[Amethyst-iOS](https://github.com/AngelAuraMC/Amethyst-iOS)** by AngelAuraMC, which descends from [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher_iOS). The Java runtime for iOS, the graphics translation layers, touch controls and mod-loader support are all their work. Vesper adds its name, look and builds on GitHub's machines. Please support the upstream project.
+
+### Before you install
+
+- **Not on the App Store.** Apple doesn't allow apps that run Java this way, so you install the `.ipa` yourself with **SideStore** or **AltStore**, or the `-trollstore.tipa` with **TrollStore** where supported.
+- **JIT is required** (for example StikDebug, or TrollStore's built-in JIT).
+- **iOS 14 to iOS 18 only.** iOS 26 and later block the JIT that Java needs; upstream is researching a way forward. The app tells you if your system isn't supported.
+- A recent device with 4 GB of RAM or more is recommended for modern versions and mods.
+
+### Accounts
+
+- **Microsoft account that owns Minecraft: Java Edition:** plays everything.
+- **Microsoft account without the game:** plays the official demo.
+- **Local accounts** can't download the game on their own; the full game needs a Microsoft account that owns it. Vesper doesn't offer cracked play.
+
+### Differences from Amethyst
+
+- Vesper name and icons; the bundle ID is `dev.vesper.ios`.
+- Built with GitHub Actions on GitHub-hosted Macs (`.github/workflows/vesper.yml`).
+
+### License
+
+GNU GPL v3.0, the same as upstream (see [LICENSE](LICENSE)). Minecraft is a trademark of Mojang Studios; Vesper is not affiliated with Mojang, Microsoft or Apple.
+
+---
+
+<details><summary><b>Upstream README (Amethyst-iOS)</b></summary>
+
 # Angel Aura Amethyst (iOS)
 [![Development build](https://github.com/AngelAuraMC/Amethyst-iOS/actions/workflows/development.yml/badge.svg?branch=main)](https://github.com/AngelAuraMC/Amethyst-iOS/actions/workflows/development.yml)
 [![Crowdin](https://badges.crowdin.net/angelauramc/localized.svg)](https://crowdin.com/project/angelauramc)
@@ -105,3 +140,5 @@ Amethyst is amazing, and surprisingly stable, and it wouldn't be this way withou
 - [UnzipKit](https://github.com/abbeycode/UnzipKit): [BSD-2 License](https://github.com/abbeycode/UnzipKit/blob/master/LICENSE).
 - [DyldDeNeuralyzer](https://github.com/xpn/DyldDeNeuralyzer): bypasses Library Validation for loading external runtime
 - Thanks to [MCHeads](https://mc-heads.net) for providing Minecraft avatars.
+
+</details>
